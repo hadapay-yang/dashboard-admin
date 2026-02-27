@@ -10,11 +10,6 @@ export const frontendNavData: NavProps["data"] = [
 				path: "/workbench",
 				icon: <Icon icon="local:ic-workbench" size="24" />,
 			},
-			{
-				title: "sys.nav.analysis",
-				path: "/analysis",
-				icon: <Icon icon="local:ic-analysis" size="24" />,
-			},
 		],
 	},
 ];
